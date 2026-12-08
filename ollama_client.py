@@ -41,6 +41,5 @@ def ask_ollama(system_prompt, user_prompt):
 # model request that returns JSON response
 def ask_ollama_json(system_prompt, user_message):
     data = ask_ollama(system_prompt, user_message)
-    print("RAW JSON RESPONSE:\n" + data)
     return parse_json_response(data)
 

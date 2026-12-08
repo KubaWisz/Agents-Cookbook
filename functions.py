@@ -5,8 +5,6 @@ import json
 #helper function that cleans up json formatting from model outputs
 def parse_json_response(response):
 
-    print("TRIMMED OUTPUT:\n" + response)
-
     response = response.strip()
 
     # Remove markdown code fences if the model adds them
@@ -22,7 +20,5 @@ def parse_json_response(response):
         "",
         response
     )
-
-    print("\nFINISHED\n:" + response)
 
     return json.loads(response)
