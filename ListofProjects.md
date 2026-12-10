@@ -32,6 +32,8 @@ Here’s the list with the project number and name substituted:
 
 Absolutely. Given your setup—**local Ollama + M5 MacBook + VS Code + Claude Code**—you have a very good environment for building small agentic prototypes without needing cloud infrastructure.
 
+I will start with assuming that you have defined an ollama_client python file that outputs results in string in one function and json in another, with a valid parser used for responses.
+
 The key is to **avoid starting with “build an agent.”** Instead, build tiny systems that demonstrate one architectural pattern each. You can then keep the repositories around as a personal “agent architecture cookbook.”
 
 ## A good progression
